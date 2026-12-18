@@ -1,0 +1,49 @@
+{
+  "name": "BentoFolio Kit",
+  "short_name": "BentoFolio",
+  "description": "Starter kit portofolio bento dan dashboard dampak interaktif berbasis React, TypeScript, Tailwind CSS, dan Framer Motion.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#eef0f7",
+  "theme_color": "#4b55f6",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/favicon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/favicon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["productivity", "design", "developer"],
+  "screenshots": [],
+  "shortcuts": [
+    {
+      "name": "Ringkasan",
+      "short_name": "Ringkasan",
+      "description": "Dashboard portofolio & dampak desain",
+      "url": "/#/overview",
+      "icons": [{ "src": "/favicon-96.png", "sizes": "96x96" }]
+    },
+    {
+      "name": "Studi Kasus",
+      "short_name": "Proyek",
+      "description": "Katalog proyek terpilih",
+      "url": "/#/projects",
+      "icons": [{ "src": "/favicon-96.png", "sizes": "96x96" }]
+    },
+    {
+      "name": "Motion Lab",
+      "short_name": "Motion Lab",
+      "description": "Eksperimen mikro-interaksi & preset spring",
+      "url": "/#/exploration",
+      "icons": [{ "src": "/favicon-96.png", "sizes": "96x96" }]
+    }
+  ]
+}
